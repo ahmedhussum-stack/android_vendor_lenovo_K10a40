@@ -24,4 +24,4 @@ PRODUCT_PACKAGES := \
 PRODUCT_COPY_FILES := \
     packages/wallpapers/LivePicker/android.software.live_wallpaper.xml:/system/etc/permissions/android.software.live_wallpaper.xml
 
-$(call inherit-product, vendor/lenovo/p1m/p1m-vendor-blobs.mk)
+$(call inherit-product, vendor/lenovo/K10a40/K10a40-vendor-blobs.mk)
