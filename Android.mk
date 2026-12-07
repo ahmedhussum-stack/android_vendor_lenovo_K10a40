@@ -1,6 +1,6 @@
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),p1m)
+ifeq ($(TARGET_DEVICE),K10a40)
 
 include $(CLEAR_VARS)
 LOCAL_MODULE := libcustom_prop
